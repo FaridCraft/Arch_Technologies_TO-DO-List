@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== BACKGROUND FLOATING SHAPES ===== -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- ===== MAIN CONTAINER ===== -->
+    <div class="container">
+
+        <!-- App Header -->
+        <header class="app-header">
+            <div class="header-icon">
+                <span class="checkmark">&#10003;</span>
+            </div>
+            <h1>To-Do List</h1>
+            <p class="subtitle">Stay organized, get things done.</p>
+            <div class="header-decoration">
+                <span class="dot dot-1"></span>
+                <span class="dot dot-2"></span>
+                <span class="dot dot-3"></span>
+            </div>
+        </header>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <div class="input-wrapper">
+                <input
+                    type="text"
+                    id="taskInput"
+                    class="task-input"
+                    placeholder="What needs to be done?"
+                    maxlength="150"
+                    autocomplete="off"
+                >
+                <div class="input-highlight"></div>
+            </div>
+            <button id="addBtn" class="add-btn" title="Add Task">
+                <span class="btn-icon">+</span>
+                <span class="btn-text">Add</span>
+                <span class="btn-ripple"></span>
+            </button>
+        </div>
+
+        <!-- Error message -->
+        <p id="errorMsg" class="error-msg"></p>
+
+        <!-- Task Counter -->
+        <div class="task-stats" id="taskStats">
+            <span id="taskCount" class="task-count-text">0 tasks</span>
+            <button id="clearAllBtn" class="clear-all-btn" style="display: none;">
+                <span class="clear-icon">🧹</span> Clear All
+            </button>
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList" class="task-list"></ul>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state">
+            <div class="empty-icon">📝</div>
+            <p class="empty-title">No tasks yet!</p>
+            <p class="empty-sub">Add a task above to get started.</p>
+            <div class="empty-arrow">↑</div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <p>Built with <span class="heart">❤️</span> using HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
